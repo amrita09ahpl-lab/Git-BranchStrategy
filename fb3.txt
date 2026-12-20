@@ -1,0 +1,34 @@
+========================================
+        FEATURE BRANCH - 1ST
+========================================
+
+Project Name: GitHub Branching Strategy
+Branch Name: FeatureBranch-1st
+File Name: fb3.txt
+
+Feature: User Profile Management
+
+Description:
+This feature allows registered users to manage
+and update their personal profile information.
+
+Functionalities:
+1. View user profile details.
+2. Update username.
+3. Update email address.
+4. Add profile information.
+5. Update contact details.
+6. Save profile changes.
+7. Display profile update confirmation.
+
+Development Status: In Progress
+
+Developer Notes:
+- User profile page is created.
+- Profile information display is planned.
+- Update functionality is under development.
+- Profile testing is pending.
+
+========================================
+        END OF FEATURE 3
+========================================
