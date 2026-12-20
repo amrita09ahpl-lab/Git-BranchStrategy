@@ -1,0 +1,47 @@
+PROJECT: GitHub Branching Strategy
+
+Branch Name: Develop
+File Name: d3.txt
+
+1. Project Introduction
+This file is created to practice advanced
+Git branching and collaboration concepts.
+
+2. DevOps Implementation
+- Manage source code using Git.
+- Host repositories using GitHub.
+- Automate builds using Jenkins.
+- Deploy applications using AWS.
+- Monitor application performance.
+
+3. Version Control Activities
+- Track changes in project files.
+- Create and manage multiple branches.
+- Perform commits with meaningful messages.
+- Push and pull repository updates.
+- Merge development changes into main.
+
+4. AWS Infrastructure
+- Configure EC2 instances.
+- Create and manage S3 buckets.
+- Configure VPC networking.
+- Manage IAM permissions.
+- Monitor resources using CloudWatch.
+
+5. Quality Assurance
+- Perform application testing.
+- Identify and resolve errors.
+- Review updated source code.
+- Verify application functionality.
+
+6. Project Deployment
+After successful development and testing,
+the approved changes will be merged
+into the main branch for production.
+
+7. Project Status
+Development Status: In Progress
+Testing Status: Pending
+Deployment Status: Pending
+
+End of d3.txt
