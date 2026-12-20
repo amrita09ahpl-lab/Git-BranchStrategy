@@ -1,0 +1,35 @@
+========================================
+       FEATURE BRANCH - 2ND
+========================================
+
+Project Name: GitHub Branching Strategy
+Branch Name: FeatureBranch-2nd
+File Name: fb2.2.txt
+
+Feature: Shopping Cart Management
+
+Description:
+This feature allows customers to add products
+to their shopping cart and manage selected items
+before placing an order.
+
+Functionalities:
+1. Add products to the shopping cart.
+2. Remove products from the cart.
+3. Update product quantities.
+4. Calculate the total product price.
+5. View selected products.
+6. Display the cart summary.
+7. Proceed to checkout.
+
+Development Status: In Progress
+
+Developer Notes:
+- Shopping cart page is created.
+- Add-to-cart functionality is planned.
+- Quantity update functionality is pending.
+- Cart calculation testing is pending.
+
+========================================
+       END OF FEATURE 2.2
+========================================

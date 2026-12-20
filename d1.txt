@@ -1,0 +1,40 @@
+PROJECT: GitHub Branching Strategy
+
+Branch Name: Develop
+File Name: d1.txt
+
+1. Introduction
+This file is created inside the develop branch
+to practice Git branching and version control.
+
+2. Development Activities
+- Create new project files.
+- Update existing application code.
+- Test new features.
+- Fix development bugs.
+- Maintain project documentation.
+
+3. Cloud Technologies
+- Amazon EC2
+- Amazon S3
+- Amazon VPC
+- AWS IAM
+- AWS CloudFormation
+
+4. Development Environment
+Operating System: Ubuntu Linux
+Version Control: Git
+Repository Hosting: GitHub
+Branch: Develop
+
+5. Testing Activities
+- Verify application functionality.
+- Perform basic integration testing.
+- Check configuration changes.
+- Review code before merging.
+
+6. Project Status
+Current Status: Development in Progress
+Next Step: Merge approved changes into main branch.
+
+End of d1.txt

@@ -1,0 +1,36 @@
+========================================
+       FEATURE BRANCH - 2ND
+========================================
+
+Project Name: GitHub Branching Strategy
+Branch Name: FeatureBranch-2nd
+File Name: fb2.3.txt
+
+Feature: Order Management Module
+
+Description:
+This feature allows customers to place orders
+and track their purchase details through the
+e-commerce application.
+
+Functionalities:
+1. Create a new customer order.
+2. Generate a unique order ID.
+3. View order details.
+4. Track order status.
+5. Update order information.
+6. Cancel an order when permitted.
+7. Display order confirmation.
+8. Maintain order history.
+
+Development Status: In Progress
+
+Developer Notes:
+- Order management page is created.
+- Order creation functionality is planned.
+- Order tracking functionality is pending.
+- Order testing is pending.
+
+========================================
+       END OF FEATURE 2.3
+========================================

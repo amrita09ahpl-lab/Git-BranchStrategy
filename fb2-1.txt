@@ -1,0 +1,34 @@
+========================================
+       FEATURE BRANCH - 2ND
+========================================
+
+Project Name: GitHub Branching Strategy
+Branch Name: FeatureBranch-2nd
+File Name: fb2.1.txt
+
+Feature: Product Management Module
+
+Description:
+This feature allows administrators to manage
+products in an e-commerce application.
+
+Functionalities:
+1. Add new products.
+2. Update product information.
+3. Delete unavailable products.
+4. View all available products.
+5. Update product prices.
+6. Manage product categories.
+7. Display product details.
+
+Development Status: In Progress
+
+Developer Notes:
+- Product management page is created.
+- Product details functionality is planned.
+- Price update functionality is pending.
+- Product testing is pending.
+
+========================================
+       END OF FEATURE 2.1
+========================================
