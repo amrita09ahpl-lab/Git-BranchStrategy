@@ -1,0 +1,32 @@
+========================================
+        FEATURE BRANCH - 1ST
+========================================
+
+Project Name: GitHub Branching Strategy
+Branch Name: FeatureBranch-1st
+File Name: fb1.txt
+
+Feature: User Registration Module
+
+Description:
+This feature implements a basic user registration
+functionality for our application.
+
+Functionalities:
+1. New user registration.
+2. Username validation.
+3. Email address verification.
+4. Password validation.
+5. Display registration success message.
+
+Development Status: In Progress
+
+Developer Notes:
+- Registration form is created.
+- Input validation is planned.
+- Email verification will be added.
+- Testing is pending.
+
+========================================
+        END OF FEATURE 1
+========================================

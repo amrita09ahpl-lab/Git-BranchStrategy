@@ -1,0 +1,16 @@
+File Name: RB1.txt
+Branch Name: ReleaseBranches
+Project: GitHub Branching Strategy
+Module: Release Management
+
+1. This is the first release file in the ReleaseBranches branch.
+2. This branch is used to prepare stable versions of the application.
+3. Developers perform final testing before releasing the application.
+4. Bugs and issues are fixed before production deployment.
+5. The release branch is merged into the main branch after approval.
+6. Release updates are also merged back into the develop branch.
+
+Release Version: 1.0
+Release Status: Testing
+Created By: Release Management Team
+Approved By: Project Manager

@@ -1,0 +1,33 @@
+========================================
+        FEATURE BRANCH - 1ST
+========================================
+
+Project Name: GitHub Branching Strategy
+Branch Name: FeatureBranch-1st
+File Name: fb4.txt
+
+Feature: Password Reset Module
+
+Description:
+This feature allows registered users to reset
+their forgotten passwords securely.
+
+Functionalities:
+1. Enter registered email address.
+2. Verify user email.
+3. Generate password reset request.
+4. Allow users to create a new password.
+5. Confirm the new password.
+6. Display password reset success message.
+
+Development Status: In Progress
+
+Developer Notes:
+- Password reset page is created.
+- Email verification is pending.
+- New password validation is planned.
+- Functional testing is pending.
+
+========================================
+        END OF FEATURE 4
+========================================
