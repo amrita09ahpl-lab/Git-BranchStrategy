@@ -1,0 +1,31 @@
+# Main Branch - Mainfile1
+
+## Project Name: GitHub Branching Strategy
+
+### File Information
+- File Name: mainfile1.txt
+- Branch Name: main
+- Version: 1.0
+- Status: Active
+
+### Project Overview
+This file contains the main branch project information.
+
+The main branch represents the stable version of our project. All tested and approved changes are maintained here.
+
+### Main Branch Activities
+1. Maintain stable project files.
+2. Review changes from the develop branch.
+3. Accept approved hotfix updates.
+4. Maintain project documentation.
+5. Ensure application stability.
+
+### Development Team
+- Developer 1: Application Development
+- Developer 2: Testing
+- Developer 3: Deployment
+
+### Conclusion
+The main branch contains the production-ready version of the project.
+
+End of Mainfile1.
