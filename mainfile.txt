@@ -1,0 +1,36 @@
+PROJECT: GitHub Branching Strategy
+
+Branch Name: Main
+File Name: mainfile.txt
+
+1. Introduction
+This is the main branch of our GitHub project.
+It contains the stable version of the project.
+
+2. Project Information
+Project Name: Cloud Infrastructure Management
+Technology: Git, GitHub, AWS and Linux
+Environment: Development and Production
+
+3. Main Branch Activities
+- Store stable project files.
+- Maintain important project documentation.
+- Merge approved changes from the develop branch.
+- Maintain project history and versions.
+
+4. AWS Services
+- Amazon EC2
+- Amazon S3
+- Amazon VPC
+- AWS IAM
+- Amazon CloudWatch
+
+5. Team Information
+Team: Cloud Computing Team
+Project Status: In Progress
+
+6. Conclusion
+This file is created for practicing Git commands,
+branch management, merging and pushing files to GitHub.
+
+End of Main Branch File.
