@@ -1,0 +1,33 @@
+========================================
+        FEATURE BRANCH - 1ST
+========================================
+
+Project Name: GitHub Branching Strategy
+Branch Name: FeatureBranch-1st
+File Name: fb2.txt
+
+Feature: User Login Module
+
+Description:
+This feature implements a login functionality
+for registered users to access the application.
+
+Functionalities:
+1. User login with registered email.
+2. Password verification.
+3. Validate user credentials.
+4. Display login success message.
+5. Display error message for invalid credentials.
+6. Provide logout functionality.
+
+Development Status: In Progress
+
+Developer Notes:
+- Login page structure is created.
+- Credential validation is pending.
+- Authentication testing is pending.
+- Logout functionality will be implemented.
+
+========================================
+        END OF FEATURE 2
+========================================
